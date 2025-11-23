@@ -1,1 +1,5 @@
 This is the line 1 in file A
+[master bdf9f5f] Line 1 is added in file A
+ 1 file changed, 1 insertion(+)
+ create mode 100644 revert-progm/A.txt
+This is the line 2 in file A
